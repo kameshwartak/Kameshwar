@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kameshwar.com.np/sitemap.xml
